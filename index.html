@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Life Playlist</title>
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+<!-- ==========================================
+     HEADER
+     ========================================== -->
+
+<header class="header">
+
+    <a href="#" class="logo">
+        <span class="logo-icon">♫</span>
+
+        <span class="logo-text">
+            MY LIFE<br>
+            PLAYLIST
+        </span>
+    </a>
+
+
+    <nav class="navigation">
+        <a href="#playlist">PLAYLIST</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+
+</header>
+
+
+
+<!-- ==========================================
+     HERO
+     ========================================== -->
+
+<section class="hero">
+
+    <div class="hero-decoration decoration-one"></div>
+    <div class="hero-decoration decoration-two"></div>
+
+    <p class="eyebrow">MY PERSONAL PLAYLIST</p>
+
+    <!-- EDIT HERE: 메인 제목 -->
+    <h1>
+        일상에 남은<br>
+        <span>세 곡</span>
+    </h1>
+
+    <!-- EDIT HERE: 메인 소개 문구 -->
+    <p class="hero-description">
+        자주 듣는 음악에는 각자의 이유가 있다.<br>
+        나의 일상에 자연스럽게 스며든 세 곡을 소개합니다.
+    </p>
+
+    <div class="hero-info">
+        <span>03 SONGS</span>
+        <span class="hero-dot">●</span>
+        <span>MY 2026 PLAYLIST</span>
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     PLAYLIST SEARCH
+     ========================================== -->
+
+<section class="playlist-header">
+
+    <div>
+        <p class="section-label">MY COLLECTION</p>
+
+        <h2>나의 플레이리스트</h2>
+    </div>
+
+
+    <!-- 방문자가 곡을 검색하는 입력창 -->
+    <div class="search-box">
+
+        <span class="search-icon">⌕</span>
+
+        <input
+            type="text"
+            id="songSearch"
+            placeholder="곡 제목 또는 아티스트 검색"
+        >
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     SONG PLAYLIST
+     ========================================== -->
+
+<main id="playlist">
+
+
+    <!-- ======================================
+         SONG 01
+         ====================================== -->
+
+    <article class="song-card song-one">
+
+        <div class="card-top">
+
+            <span class="song-number">01</span>
+
+            <span class="song-tag">
+                HEALING
+            </span>
+
+        </div>
+
+
+        <!-- 모든 이미지 크기를 CSS에서 동일하게 설정 -->
+        <div class="album-image">
+
+            <img
+                src="song1.jpg"
+                alt="생각을 멈추다보면"
+            >
+
+            <a
+                href="https://youtu.be/to3sjq-CAvA?si=twBa15rPj5yNQBMl"
+                target="_blank"
+                class="play-button"
+            >
+                ▶
+            </a>
+
+        </div>
+
+
+        <div class="song-content">
+
+            <!-- EDIT HERE: 곡 제목 -->
+            <h3>생각을 멈추다보면</h3>
+
+            <!-- EDIT HERE: 가수 -->
+            <p class="artist">최유리</p>
+
+
+            <div class="song-line"></div>
+
+
+            <!-- EDIT HERE: 곡 설명 -->
+            <p class="description">
+                잠시 생각을 내려놓고 싶을 때 자연스럽게 찾게 되는 곡.
+                잔잔한 분위기가 곡 전체를 감싸고 있어 편안하게 들을 수 있다.
+            </p>
+
+
+            <div class="listen-point">
+
+                <span>LISTEN FOR</span>
+
+                <!-- EDIT HERE: 듣는 포인트 -->
+                <strong>잔잔한 분위기</strong>
+
+            </div>
+
+
+            <!-- EDIT HERE: 개인적인 감상 -->
+            <p class="my-story">
+                복잡한 생각이 많을 때 이 노래를 들으면
+                잠시 주변의 소음에서 벗어난 기분이 든다.
+                특별한 상황이 아니어도 자연스럽게 다시 찾게 되는 곡이다.
+            </p>
+
+
+            <a
+                href="https://youtu.be/to3sjq-CAvA?si=twBa15rPj5yNQBMl"
+                target="_blank"
+                class="listen-button"
+            >
+                <span>LISTEN ON YOUTUBE</span>
+                <span class="arrow">↗</span>
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- ======================================
+         SONG 02
+         ====================================== -->
+
+    <article class="song-card song-two">
+
+        <div class="card-top">
+
+            <span class="song-number">02</span>
+
+            <span class="song-tag">
+                DAILY MOOD
+            </span>
+
+        </div>
+
+
+        <div class="album-image">
+
+            <img
+                src="song2.jpg"
+                alt="기상청"
+            >
+
+            <a
+                href="https://youtu.be/ibgjzLnd4NA?si=J2AnOJ3FeBfFGYsg"
+                target="_blank"
+                class="play-button"
+            >
+                ▶
+            </a>
+
+        </div>
+
+
+        <div class="song-content">
+
+            <!-- EDIT HERE: 곡 제목 -->
+            <h3>기상청</h3>
+
+            <!-- EDIT HERE: 가수 -->
+            <p class="artist">낯선아이</p>
+
+
+            <div class="song-line"></div>
+
+
+            <!-- EDIT HERE: 곡 설명 -->
+            <p class="description">
+                특별히 집중해서 듣지 않아도 일상 속에 자연스럽게
+                흘러가는 듯한 느낌이 매력적인 곡.
+                공부하거나 이동할 때 배경음악처럼 듣기 좋다.
+            </p>
+
+
+            <div class="listen-point">
+
+                <span>LISTEN FOR</span>
+
+                <!-- EDIT HERE: 듣는 포인트 -->
+                <strong>일상의 배경음악</strong>
+
+            </div>
+
+
+            <!-- EDIT HERE: 개인적인 감상 -->
+            <p class="my-story">
+                하루를 보내면서 음악을 찾아 듣는 순간보다
+                그냥 틀어놓고 생활하는 시간이 더 많을 때가 있다.
+                이 곡은 그런 순간에 특히 잘 어울린다.
+            </p>
+
+
+            <a
+                href="https://youtu.be/ibgjzLnd4NA?si=J2AnOJ3FeBfFGYsg"
+                target="_blank"
+                class="listen-button"
+            >
+                <span>LISTEN ON YOUTUBE</span>
+                <span class="arrow">↗</span>
+            </a>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- ======================================
+         SONG 03
+         ====================================== -->
+
+    <article class="song-card song-three">
+
+        <div class="card-top">
+
+            <span class="song-number">03</span>
+
+            <span class="song-tag">
+                FAVORITE
+            </span>
+
+        </div>
+
+
+        <div class="album-image">
+
+            <img
+                src="song3.jpg"
+                alt="친구 THANK U"
+            >
+
+            <a
+                href="https://youtu.be/4BSexJbNNLY?si=3qdy35ZEwK9ecff2"
+                target="_blank"
+                class="play-button"
+            >
+                ▶
+            </a>
+
+        </div>
+
+
+        <div class="song-content">
+
+            <!-- EDIT HERE: 곡 제목 -->
+            <h3>친구 <span>(THANK U)</span></h3>
+
+            <!-- EDIT HERE: 가수 -->
+            <p class="artist">ATEEZ</p>
+
+
+            <div class="song-line"></div>
+
+
+            <!-- EDIT HERE: 곡 설명 -->
+            <p class="description">
+                인상적인 가사와 리듬감이 기억에 오래 남는 곡.
+                처음 들었을 때의 느낌뿐만 아니라 반복해서 들을수록
+                새로운 부분이 들리는 것이 좋다.
+            </p>
+
+
+            <div class="listen-point">
+
+                <span>LISTEN FOR</span>
+
+                <!-- EDIT HERE: 듣는 포인트 -->
+                <strong>가사 &amp; 리듬감</strong>
+
+            </div>
+
+
+            <!-- EDIT HERE: 개인적인 감상 -->
+            <p class="my-story">
+                기분을 조금 바꾸고 싶을 때 듣게 되는 음악이다.
+                특히 리듬이 귀에 남아서 한 번 들으면
+                자연스럽게 다시 찾아 듣게 된다.
+            </p>
+
+
+            <a
+                href="https://youtu.be/4BSexJbNNLY?si=3qdy35ZEwK9ecff2"
+                target="_blank"
+                class="listen-button"
+            >
+                <span>LISTEN ON YOUTUBE</span>
+                <span class="arrow">↗</span>
+            </a>
+
+        </div>
+
+    </article>
+
+
+</main>
+
+
+
+<!-- ==========================================
+     QUICK VIEW TABLE
+     ========================================== -->
+
+<section class="quick-view">
+
+    <div class="section-title">
+
+        <p class="section-label">
+            QUICK VIEW
+        </p>
+
+        <h2>
+            한눈에 보는 플레이리스트
+        </h2>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>NO.</th>
+                    <th>SONG</th>
+                    <th>ARTIST</th>
+                    <th>MOOD</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <!-- EDIT HERE: 표 내용 -->
+
+                <tr>
+                    <td>01</td>
+                    <td>생각을 멈추다보면</td>
+                    <td>최유리</td>
+                    <td>잔잔한 분위기</td>
+                </tr>
+
+
+                <tr>
+                    <td>02</td>
+                    <td>기상청</td>
+                    <td>낯선아이</td>
+                    <td>일상의 배경음악</td>
+                </tr>
+
+
+                <tr>
+                    <td>03</td>
+                    <td>친구 (THANK U)</td>
+                    <td>ATEEZ</td>
+                    <td>가사 &amp; 리듬감</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     ABOUT / SUMMARY
+     ========================================== -->
+
+<section id="about" class="about-section">
+
+    <div class="music-symbol">
+        ♫
+    </div>
+
+
+    <p class="section-label">
+        PLAYLIST NOTE
+    </p>
+
+
+    <!-- EDIT HERE: 마지막 제목 -->
+    <h2>
+        결국, 다시 찾게 되는 음악
+    </h2>
+
+
+    <!-- EDIT HERE: 마지막 설명 -->
+    <p class="about-text">
+        세 곡의 분위기는 서로 다르지만,
+        모두 특별한 노력 없이 일상 속에서 자연스럽게
+        반복해서 듣게 되는 음악이다.
+        나에게 좋은 음악은 하나의 감정을 강하게 전달하기보다
+        하루의 여러 순간에 편안하게 머무르는 음악에 가깝다.
+    </p>
+
+
+    <div class="keyword-list">
+
+        <!-- EDIT HERE: 키워드 -->
+
+        <span>한국어 가사</span>
+        <span>일상의 음악</span>
+        <span>자연스러운 반복</span>
+        <span>부담 없는 분위기</span>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FOOTER
+     ========================================== -->
+
+<footer>
+
+    <div class="footer-logo">
+        <span>♫</span>
+        MY LIFE PLAYLIST
+    </div>
+
+    <p>
+        CURATED IN 2026
+    </p>
+
+</footer>
+
+
+
+<!-- ==========================================
+     SEARCH SCRIPT
+     ========================================== -->
+
+<script>
+
+const searchInput = document.getElementById("songSearch");
+const songCards = document.querySelectorAll(".song-card");
+
+searchInput.addEventListener("input", function () {
+
+    const keyword = this.value.toLowerCase().trim();
+
+    songCards.forEach(function (card) {
+
+        const text = card.innerText.toLowerCase();
+
+        if (text.includes(keyword)) {
+
+            card.style.display = "flex";
+
+        } else {
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+});
+
+</script>
+
+
+</body>
+</html>
